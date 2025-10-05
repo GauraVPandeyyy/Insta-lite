@@ -1,8 +1,9 @@
+require('dotenv').config();
+
 const cookieParser = require('cookie-parser')
 const app = require('./src/app')
 const ConnectDB = require('./src/db/db')
 
-require('dotenv').config();
 ConnectDB();
 app.use(cookieParser());
 
